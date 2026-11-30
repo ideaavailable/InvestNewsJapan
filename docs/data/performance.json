@@ -9,11 +9,54 @@
   "total_loss": 0,
   "max_drawdown": 0,
   "peak_capital": 10000000,
-  "daily_results": [],
+  "daily_results": [
+    {
+      "date": "2026-11-20",
+      "eval_date": "2026-11-20",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    },
+    {
+      "date": "2026-11-24",
+      "eval_date": "2026-11-24",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    },
+    {
+      "date": "2026-11-25",
+      "eval_date": "2026-11-25",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    },
+    {
+      "date": "2026-11-26",
+      "eval_date": "2026-11-26",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    },
+    {
+      "date": "2026-11-27",
+      "eval_date": "2026-11-27",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    },
+    {
+      "date": "2026-11-30",
+      "eval_date": "2026-11-30",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
+    }
+  ],
   "open_positions": [],
   "pending_entries": [],
-  "last_entered_report_date": null,
-  "last_processed_date": null,
+  "last_entered_report_date": "2026-11-27",
+  "last_processed_date": "2026-11-30",
   "strategy": "v2",
   "strategy_started": "2026-11-28",
   "strategy_note": "Trend-swing v2: long-only, Nikkei regime filter, 2xATR stop, +2R target, +1R partial, 0.5% risk per trade, max 5 positions."
