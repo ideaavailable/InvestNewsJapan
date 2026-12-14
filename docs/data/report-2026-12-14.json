@@ -1,0 +1,1287 @@
+{
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T18:16:58.252823+09:00",
+  "market_summary": {
+    "nikkei225": {
+      "close": null,
+      "change": null,
+      "change_pct": null
+    },
+    "topix": {
+      "close": 401.4,
+      "change": 4.5,
+      "change_pct": 1.13
+    },
+    "mothers": {
+      "close": 549.0,
+      "change": 11.7,
+      "change_pct": 2.18
+    },
+    "sp500": {
+      "close": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28
+    },
+    "nasdaq": {
+      "close": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
+    },
+    "dow": {
+      "close": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31
+    },
+    "vix": {
+      "close": 23.1,
+      "change": -0.15,
+      "change_pct": -0.65
+    },
+    "usdjpy": {
+      "close": 161.85,
+      "change": 0.29,
+      "change_pct": 0.18
+    },
+    "eurjpy": {
+      "close": 174.19,
+      "change": 0.33,
+      "change_pct": 0.19
+    },
+    "crude_oil": {
+      "close": 78.15,
+      "change": 0.95,
+      "change_pct": 1.23
+    },
+    "gold": {
+      "close": 3713.4,
+      "change": -30.3,
+      "change_pct": -0.81
+    },
+    "cme_nikkei": {
+      "close": 59040.0,
+      "change": 370.0,
+      "change_pct": 0.63
+    }
+  },
+  "macro_outlook": {
+    "summary": "マクロ環境に懸念材料あり。慎重なポジション管理を推奨。損切りラインの遵守を徹底し、ポジションサイズは控えめに。",
+    "key_factors": [
+      {
+        "factor": "米国市場",
+        "impact": "neutral",
+        "detail": "S&P500は+0.28%と小動き。市場への影響は限定的。"
+      },
+      {
+        "factor": "為替",
+        "impact": "mixed",
+        "detail": "USD/JPY 161.85円（前日比+0.18%）。歴史的な円安水準が持続しており、輸出企業にはプラスだが、為替介入リスクや輸入コスト増が警戒材料。"
+      },
+      {
+        "factor": "VIX",
+        "impact": "negative",
+        "detail": "VIX 23.1とやや上昇。市場は不安定さを増しており、ポジション量の抑制を推奨。"
+      },
+      {
+        "factor": "米金利",
+        "impact": "negative",
+        "detail": "米10年債利回りが4.88%と高水準。グロース株への重荷に。"
+      }
+    ],
+    "risk_level": "elevated",
+    "market_forecast": {
+      "direction": "neutral",
+      "confidence": "moderate"
+    },
+    "sector_implications": {},
+    "detailed_commentary": "前日の米国市場はS&P500が+0.28%とほぼ横ばいで推移。手掛かり材料に乏しく、方向感の定まらない展開だった。東京市場への影響は中立的だが、独自材料での値動きが中心となりそうだ。 為替市場ではドル円が161.85円と高水準を維持。輸出企業の業績押し上げ効果が期待される一方、政府・日銀による為替介入への警戒感も根強い。この水準では自動車・電子部品セクターが恩恵を受けやすいが、内需・輸入関連企業にとってはコスト増の重荷となる。 VIXが23.1とやや高い水準にあり（前日比-0.7%）、市場の先行き不透明感が意識されている。デイトレードではポジションサイズを通常の70-80%に抑制し、損切りラインを通常より浅めに設定することを推奨する。 米国10年債利回りは4.88%と高水準を維持。金利上昇局面ではPERの高いグロース株が理論的な株価下落圧力を受けやすく、バリュー株や高配当株への選好が強まる可能性がある。"
+  },
+  "sentiment": {
+    "news_sentiment": {
+      "score": 0.0,
+      "label": "中立",
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1
+    },
+    "vix_sentiment": -0.1,
+    "breadth_sentiment": 0.17,
+    "volume_sentiment": 0.0,
+    "combined_score": 0.012,
+    "overall": "中立",
+    "fear_greed_index": 50,
+    "fear_greed_label": "neutral",
+    "market_breadth": {
+      "advancing": 90,
+      "declining": 25,
+      "ratio": 0.78
+    },
+    "vix_level": 23.1
+  },
+  "market_forecast": {
+    "direction": "neutral",
+    "confidence": "moderate"
+  },
+  "sector_analysis": {
+    "heatmap": {
+      "電気機器": 1.7,
+      "半導体": 3.65,
+      "機械": 0.61,
+      "輸送用機器": 2.42,
+      "ゴム": 1.84,
+      "銀行": -0.77,
+      "証券": 0.32,
+      "保険": -3.13,
+      "その他金融": -1.26,
+      "卸売": 0.63,
+      "医薬品": 1.35,
+      "情報通信": 1.18,
+      "サービス": 1.0,
+      "小売": 1.65,
+      "食料品": 1.14,
+      "化学": 1.38,
+      "鉄鋼": 1.44,
+      "非鉄金属": -0.53,
+      "不動産": 2.58,
+      "陸運": 1.28,
+      "海運": 0.79,
+      "空運": 2.75,
+      "建設": 2.64,
+      "その他製品": -0.46,
+      "石油石炭": 0.0,
+      "鉱業": -2.94,
+      "電気ガス": 4.31,
+      "精密機器": 1.24
+    },
+    "focus_sectors": [
+      {
+        "sector": "電気ガス",
+        "change_pct": 4.31,
+        "direction": "上昇",
+        "reason": "セクター全体が上昇傾向（平均+4.31%）",
+        "notable_stocks": [
+          {
+            "code": "9501",
+            "name": "東京電力HD",
+            "change": 7.9276
+          },
+          {
+            "code": "9503",
+            "name": "関西電力",
+            "change": 2.9027
+          },
+          {
+            "code": "9502",
+            "name": "中部電力",
+            "change": 2.0973
+          }
+        ]
+      },
+      {
+        "sector": "半導体",
+        "change_pct": 3.65,
+        "direction": "上昇",
+        "reason": "セクター全体が上昇傾向（平均+3.65%）",
+        "notable_stocks": [
+          {
+            "code": "6920",
+            "name": "レーザーテック",
+            "change": 6.4906
+          },
+          {
+            "code": "6857",
+            "name": "アドバンテスト",
+            "change": 4.2549
+          },
+          {
+            "code": "6526",
+            "name": "ソシオネクスト",
+            "change": 3.7826
+          }
+        ]
+      },
+      {
+        "sector": "保険",
+        "change_pct": -3.13,
+        "direction": "下落",
+        "reason": "セクター全体が下落傾向（平均-3.13%）",
+        "notable_stocks": [
+          {
+            "code": "8766",
+            "name": "東京海上ホールディングス",
+            "change": -4.8321
+          },
+          {
+            "code": "8725",
+            "name": "MS&ADインシュアランス",
+            "change": -3.2375
+          },
+          {
+            "code": "8750",
+            "name": "第一生命ホールディングス",
+            "change": -1.3272
+          }
+        ]
+      },
+      {
+        "sector": "鉱業",
+        "change_pct": -2.94,
+        "direction": "下落",
+        "reason": "セクター全体が下落傾向（平均-2.94%）",
+        "notable_stocks": [
+          {
+            "code": "1605",
+            "name": "INPEX",
+            "change": -2.9429
+          }
+        ]
+      },
+      {
+        "sector": "空運",
+        "change_pct": 2.75,
+        "direction": "上昇",
+        "reason": "セクター全体が上昇傾向（平均+2.75%）",
+        "notable_stocks": [
+          {
+            "code": "9201",
+            "name": "日本航空",
+            "change": 3.0821
+          },
+          {
+            "code": "9202",
+            "name": "ANAホールディングス",
+            "change": 2.4125
+          }
+        ]
+      }
+    ]
+  },
+  "sector_rotation": {
+    "economic_phase": {
+      "phase": "peak",
+      "description": "景気ピーク/転換期：素材・エネルギーが堅調、選別が重要",
+      "score": -1,
+      "signals": [],
+      "favored_sectors": [
+        "石油石炭",
+        "鉱業",
+        "鉄鋼",
+        "非鉄金属",
+        "卸売"
+      ]
+    },
+    "rs_ranking": [
+      {
+        "sector": "電気ガス",
+        "rs_score": 182.3,
+        "avg_change": 4.309,
+        "trend_consensus": 0.0,
+        "avg_volume_ratio": 1.48,
+        "rank": 1
+      },
+      {
+        "sector": "空運",
+        "rs_score": 180.34,
+        "avg_change": 2.747,
+        "trend_consensus": 2.0,
+        "avg_volume_ratio": 1.35,
+        "rank": 2
+      },
+      {
+        "sector": "建設",
+        "rs_score": 141.58,
+        "avg_change": 2.636,
+        "trend_consensus": 1.33,
+        "avg_volume_ratio": 0.73,
+        "rank": 3
+      },
+      {
+        "sector": "ゴム",
+        "rs_score": 132.46,
+        "avg_change": 1.835,
+        "trend_consensus": 2.0,
+        "avg_volume_ratio": 0.88,
+        "rank": 4
+      },
+      {
+        "sector": "半導体",
+        "rs_score": 125.76,
+        "avg_change": 3.654,
+        "trend_consensus": -0.5,
+        "avg_volume_ratio": 0.77,
+        "rank": 5
+      },
+      {
+        "sector": "不動産",
+        "rs_score": 107.6,
+        "avg_change": 2.584,
+        "trend_consensus": 0.0,
+        "avg_volume_ratio": 1.13,
+        "rank": 6
+      },
+      {
+        "sector": "医薬品",
+        "rs_score": 95.9,
+        "avg_change": 1.352,
+        "trend_consensus": 1.57,
+        "avg_volume_ratio": 0.7,
+        "rank": 7
+      },
+      {
+        "sector": "化学",
+        "rs_score": 85.36,
+        "avg_change": 1.382,
+        "trend_consensus": 1.17,
+        "avg_volume_ratio": 0.72,
+        "rank": 8
+      },
+      {
+        "sector": "電気機器",
+        "rs_score": 79.58,
+        "avg_change": 1.703,
+        "trend_consensus": 0.53,
+        "avg_volume_ratio": 0.79,
+        "rank": 9
+      },
+      {
+        "sector": "精密機器",
+        "rs_score": 77.02,
+        "avg_change": 1.243,
+        "trend_consensus": 1.0,
+        "avg_volume_ratio": 0.8,
+        "rank": 10
+      },
+      {
+        "sector": "輸送用機器",
+        "rs_score": 74.72,
+        "avg_change": 2.416,
+        "trend_consensus": -0.62,
+        "avg_volume_ratio": 0.82,
+        "rank": 11
+      },
+      {
+        "sector": "情報通信",
+        "rs_score": 73.08,
+        "avg_change": 1.178,
+        "trend_consensus": 1.0,
+        "avg_volume_ratio": 0.72,
+        "rank": 12
+      },
+      {
+        "sector": "鉄鋼",
+        "rs_score": 69.98,
+        "avg_change": 1.435,
+        "trend_consensus": 0.5,
+        "avg_volume_ratio": 0.86,
+        "rank": 13
+      },
+      {
+        "sector": "食料品",
+        "rs_score": 68.2,
+        "avg_change": 1.136,
+        "trend_consensus": 1.0,
+        "avg_volume_ratio": 0.62,
+        "rank": 14
+      },
+      {
+        "sector": "海運",
+        "rs_score": 54.74,
+        "avg_change": 0.793,
+        "trend_consensus": 1.0,
+        "avg_volume_ratio": 0.72,
+        "rank": 15
+      },
+      {
+        "sector": "小売",
+        "rs_score": 45.7,
+        "avg_change": 1.649,
+        "trend_consensus": -0.5,
+        "avg_volume_ratio": 0.74,
+        "rank": 16
+      },
+      {
+        "sector": "機械",
+        "rs_score": 23.38,
+        "avg_change": 0.611,
+        "trend_consensus": 0.11,
+        "avg_volume_ratio": 0.8,
+        "rank": 17
+      },
+      {
+        "sector": "陸運",
+        "rs_score": 17.4,
+        "avg_change": 1.283,
+        "trend_consensus": -1.0,
+        "avg_volume_ratio": 0.72,
+        "rank": 18
+      },
+      {
+        "sector": "サービス",
+        "rs_score": 8.32,
+        "avg_change": 1.004,
+        "trend_consensus": -1.0,
+        "avg_volume_ratio": 0.91,
+        "rank": 19
+      },
+      {
+        "sector": "その他製品",
+        "rs_score": -7.76,
+        "avg_change": -0.458,
+        "trend_consensus": 0.5,
+        "avg_volume_ratio": 0.76,
+        "rank": 20
+      },
+      {
+        "sector": "卸売",
+        "rs_score": -15.4,
+        "avg_change": 0.631,
+        "trend_consensus": -1.17,
+        "avg_volume_ratio": 0.78,
+        "rank": 21
+      },
+      {
+        "sector": "証券",
+        "rs_score": -54.16,
+        "avg_change": 0.322,
+        "trend_consensus": -2.0,
+        "avg_volume_ratio": 0.76,
+        "rank": 22
+      },
+      {
+        "sector": "非鉄金属",
+        "rs_score": -60.84,
+        "avg_change": -0.531,
+        "trend_consensus": -1.0,
+        "avg_volume_ratio": 0.63,
+        "rank": 23
+      },
+      {
+        "sector": "石油石炭",
+        "rs_score": -67.04,
+        "avg_change": 0.0,
+        "trend_consensus": -2.0,
+        "avg_volume_ratio": 0.78,
+        "rank": 24
+      },
+      {
+        "sector": "その他金融",
+        "rs_score": -72.14,
+        "avg_change": -1.264,
+        "trend_consensus": -0.5,
+        "avg_volume_ratio": 0.76,
+        "rank": 25
+      },
+      {
+        "sector": "銀行",
+        "rs_score": -92.0,
+        "avg_change": -0.774,
+        "trend_consensus": -2.0,
+        "avg_volume_ratio": 1.09,
+        "rank": 26
+      },
+      {
+        "sector": "保険",
+        "rs_score": -164.64,
+        "avg_change": -3.132,
+        "trend_consensus": -1.33,
+        "avg_volume_ratio": 1.14,
+        "rank": 27
+      },
+      {
+        "sector": "鉱業",
+        "rs_score": -178.0,
+        "avg_change": -2.943,
+        "trend_consensus": -2.0,
+        "avg_volume_ratio": 1.13,
+        "rank": 28
+      }
+    ],
+    "rotation_signals": [
+      {
+        "sector": "電気ガス",
+        "direction": "inflow",
+        "strength": "strong",
+        "phase_aligned": false,
+        "comment": "電気ガスセクターに資金流入の兆候"
+      },
+      {
+        "sector": "空運",
+        "direction": "inflow",
+        "strength": "strong",
+        "phase_aligned": false,
+        "comment": "空運セクターに資金流入の兆候"
+      },
+      {
+        "sector": "建設",
+        "direction": "inflow",
+        "strength": "strong",
+        "phase_aligned": false,
+        "comment": "建設セクターに資金流入の兆候"
+      },
+      {
+        "sector": "保険",
+        "direction": "outflow",
+        "strength": "strong",
+        "comment": "保険セクターから資金流出の傾向"
+      },
+      {
+        "sector": "鉱業",
+        "direction": "outflow",
+        "strength": "strong",
+        "comment": "鉱業セクターから資金流出の傾向"
+      }
+    ],
+    "sector_scores": {
+      "電気ガス": 8.0,
+      "空運": 7.7,
+      "建設": 7.4,
+      "ゴム": 7.1,
+      "半導体": 6.9,
+      "不動産": 6.6,
+      "医薬品": 6.3,
+      "化学": 6.0,
+      "電気機器": 5.7,
+      "精密機器": 5.4,
+      "輸送用機器": 5.1,
+      "情報通信": 4.9,
+      "鉄鋼": 6.6,
+      "食料品": 4.3,
+      "海運": 4.0,
+      "小売": 3.7,
+      "機械": 3.4,
+      "陸運": 3.1,
+      "サービス": 2.9,
+      "その他製品": 2.6,
+      "卸売": 4.3,
+      "証券": 2.0,
+      "非鉄金属": 3.7,
+      "石油石炭": 3.4,
+      "その他金融": 1.1,
+      "銀行": 0.9,
+      "保険": 0.6,
+      "鉱業": 2.3
+    },
+    "sector_metrics": {
+      "電気機器": {
+        "avg_change": 1.703,
+        "avg_volume_ratio": 0.79,
+        "avg_adx": 20.6,
+        "avg_rsi": 48.8,
+        "trend_consensus": 0.53,
+        "stock_count": 15,
+        "top_movers": [
+          {
+            "code": "6723",
+            "name": "ルネサスエレクトロニクス",
+            "change": 5.5324
+          },
+          {
+            "code": "6702",
+            "name": "富士通",
+            "change": -4.7029
+          },
+          {
+            "code": "6594",
+            "name": "ニデック",
+            "change": 4.1739
+          }
+        ]
+      },
+      "半導体": {
+        "avg_change": 3.654,
+        "avg_volume_ratio": 0.77,
+        "avg_adx": 18.8,
+        "avg_rsi": 46.0,
+        "trend_consensus": -0.5,
+        "stock_count": 6,
+        "top_movers": [
+          {
+            "code": "6920",
+            "name": "レーザーテック",
+            "change": 6.4906
+          },
+          {
+            "code": "6857",
+            "name": "アドバンテスト",
+            "change": 4.2549
+          },
+          {
+            "code": "6526",
+            "name": "ソシオネクスト",
+            "change": 3.7826
+          }
+        ]
+      },
+      "機械": {
+        "avg_change": 0.611,
+        "avg_volume_ratio": 0.8,
+        "avg_adx": 23.7,
+        "avg_rsi": 48.2,
+        "trend_consensus": 0.11,
+        "stock_count": 9,
+        "top_movers": [
+          {
+            "code": "7013",
+            "name": "IHI",
+            "change": -2.5305
+          },
+          {
+            "code": "6273",
+            "name": "SMC",
+            "change": 2.4657
+          },
+          {
+            "code": "6326",
+            "name": "クボタ",
+            "change": 1.9745
+          }
+        ]
+      },
+      "輸送用機器": {
+        "avg_change": 2.416,
+        "avg_volume_ratio": 0.82,
+        "avg_adx": 19.2,
+        "avg_rsi": 51.4,
+        "trend_consensus": -0.62,
+        "stock_count": 8,
+        "top_movers": [
+          {
+            "code": "7201",
+            "name": "日産自動車",
+            "change": 4.3056
+          },
+          {
+            "code": "7211",
+            "name": "三菱自動車",
+            "change": 3.3149
+          },
+          {
+            "code": "7267",
+            "name": "ホンダ",
+            "change": 3.0278
+          }
+        ]
+      },
+      "ゴム": {
+        "avg_change": 1.835,
+        "avg_volume_ratio": 0.88,
+        "avg_adx": 10.7,
+        "avg_rsi": 57.3,
+        "trend_consensus": 2.0,
+        "stock_count": 1,
+        "top_movers": [
+          {
+            "code": "5108",
+            "name": "ブリヂストン",
+            "change": 1.8351
+          }
+        ]
+      },
+      "銀行": {
+        "avg_change": -0.774,
+        "avg_volume_ratio": 1.09,
+        "avg_adx": 21.3,
+        "avg_rsi": 35.8,
+        "trend_consensus": -2.0,
+        "stock_count": 5,
+        "top_movers": [
+          {
+            "code": "8411",
+            "name": "みずほフィナンシャル",
+            "change": -1.5789
+          },
+          {
+            "code": "8306",
+            "name": "三菱UFJフィナンシャル",
+            "change": -0.9153
+          },
+          {
+            "code": "8316",
+            "name": "三井住友フィナンシャル",
+            "change": -0.5307
+          }
+        ]
+      },
+      "証券": {
+        "avg_change": 0.322,
+        "avg_volume_ratio": 0.76,
+        "avg_adx": 19.7,
+        "avg_rsi": 38.8,
+        "trend_consensus": -2.0,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "8601",
+            "name": "大和証券グループ",
+            "change": 0.6442
+          },
+          {
+            "code": "8604",
+            "name": "野村ホールディングス",
+            "change": 0
+          }
+        ]
+      },
+      "保険": {
+        "avg_change": -3.132,
+        "avg_volume_ratio": 1.14,
+        "avg_adx": 16.4,
+        "avg_rsi": 38.7,
+        "trend_consensus": -1.33,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "8766",
+            "name": "東京海上ホールディングス",
+            "change": -4.8321
+          },
+          {
+            "code": "8725",
+            "name": "MS&ADインシュアランス",
+            "change": -3.2375
+          },
+          {
+            "code": "8750",
+            "name": "第一生命ホールディングス",
+            "change": -1.3272
+          }
+        ]
+      },
+      "その他金融": {
+        "avg_change": -1.264,
+        "avg_volume_ratio": 0.76,
+        "avg_adx": 18.6,
+        "avg_rsi": 41.1,
+        "trend_consensus": -0.5,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "8697",
+            "name": "日本取引所グループ",
+            "change": -2.8949
+          },
+          {
+            "code": "8591",
+            "name": "オリックス",
+            "change": 0.3662
+          }
+        ]
+      },
+      "卸売": {
+        "avg_change": 0.631,
+        "avg_volume_ratio": 0.78,
+        "avg_adx": 17.7,
+        "avg_rsi": 44.3,
+        "trend_consensus": -1.17,
+        "stock_count": 6,
+        "top_movers": [
+          {
+            "code": "8031",
+            "name": "三井物産",
+            "change": 1.3852
+          },
+          {
+            "code": "8053",
+            "name": "住友商事",
+            "change": 1.2698
+          },
+          {
+            "code": "8015",
+            "name": "豊田通商",
+            "change": 1.2447
+          }
+        ]
+      },
+      "医薬品": {
+        "avg_change": 1.352,
+        "avg_volume_ratio": 0.7,
+        "avg_adx": 20.0,
+        "avg_rsi": 53.6,
+        "trend_consensus": 1.57,
+        "stock_count": 7,
+        "top_movers": [
+          {
+            "code": "4543",
+            "name": "テルモ",
+            "change": 2.6983
+          },
+          {
+            "code": "4568",
+            "name": "第一三共",
+            "change": 2.1747
+          },
+          {
+            "code": "4502",
+            "name": "武田薬品工業",
+            "change": 2.1543
+          }
+        ]
+      },
+      "情報通信": {
+        "avg_change": 1.178,
+        "avg_volume_ratio": 0.72,
+        "avg_adx": 22.0,
+        "avg_rsi": 57.8,
+        "trend_consensus": 1.0,
+        "stock_count": 7,
+        "top_movers": [
+          {
+            "code": "9984",
+            "name": "ソフトバンクグループ",
+            "change": 5.8469
+          },
+          {
+            "code": "4385",
+            "name": "メルカリ",
+            "change": 4.0433
+          },
+          {
+            "code": "4307",
+            "name": "野村総合研究所",
+            "change": -1.7244
+          }
+        ]
+      },
+      "サービス": {
+        "avg_change": 1.004,
+        "avg_volume_ratio": 0.91,
+        "avg_adx": 27.7,
+        "avg_rsi": 49.8,
+        "trend_consensus": -1.0,
+        "stock_count": 5,
+        "top_movers": [
+          {
+            "code": "4755",
+            "name": "楽天グループ",
+            "change": 3.8496
+          },
+          {
+            "code": "6098",
+            "name": "リクルートホールディングス",
+            "change": 2.9229
+          },
+          {
+            "code": "4661",
+            "name": "オリエンタルランド",
+            "change": -1.4509
+          }
+        ]
+      },
+      "小売": {
+        "avg_change": 1.649,
+        "avg_volume_ratio": 0.74,
+        "avg_adx": 20.0,
+        "avg_rsi": 49.7,
+        "trend_consensus": -0.5,
+        "stock_count": 4,
+        "top_movers": [
+          {
+            "code": "8267",
+            "name": "イオン",
+            "change": 3.6681
+          },
+          {
+            "code": "9983",
+            "name": "ファーストリテイリング",
+            "change": 3.0291
+          },
+          {
+            "code": "7453",
+            "name": "良品計画",
+            "change": -0.5569
+          }
+        ]
+      },
+      "食料品": {
+        "avg_change": 1.136,
+        "avg_volume_ratio": 0.62,
+        "avg_adx": 17.6,
+        "avg_rsi": 51.8,
+        "trend_consensus": 1.0,
+        "stock_count": 5,
+        "top_movers": [
+          {
+            "code": "2801",
+            "name": "キッコーマン",
+            "change": 1.7574
+          },
+          {
+            "code": "2914",
+            "name": "日本たばこ産業",
+            "change": 1.5119
+          },
+          {
+            "code": "2802",
+            "name": "味の素",
+            "change": 1.3962
+          }
+        ]
+      },
+      "化学": {
+        "avg_change": 1.382,
+        "avg_volume_ratio": 0.72,
+        "avg_adx": 23.2,
+        "avg_rsi": 52.9,
+        "trend_consensus": 1.17,
+        "stock_count": 6,
+        "top_movers": [
+          {
+            "code": "4901",
+            "name": "富士フイルム",
+            "change": 3.209
+          },
+          {
+            "code": "4188",
+            "name": "三菱ケミカルG",
+            "change": 2.0548
+          },
+          {
+            "code": "4911",
+            "name": "資生堂",
+            "change": 1.4682
+          }
+        ]
+      },
+      "鉄鋼": {
+        "avg_change": 1.435,
+        "avg_volume_ratio": 0.86,
+        "avg_adx": 13.7,
+        "avg_rsi": 51.9,
+        "trend_consensus": 0.5,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "5401",
+            "name": "日本製鉄",
+            "change": 1.5522
+          },
+          {
+            "code": "5411",
+            "name": "JFEホールディングス",
+            "change": 1.3187
+          }
+        ]
+      },
+      "非鉄金属": {
+        "avg_change": -0.531,
+        "avg_volume_ratio": 0.63,
+        "avg_adx": 26.8,
+        "avg_rsi": 39.0,
+        "trend_consensus": -1.0,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "5803",
+            "name": "フジクラ",
+            "change": -1.9239
+          },
+          {
+            "code": "5713",
+            "name": "住友金属鉱山",
+            "change": 0.3312
+          },
+          {
+            "code": "5802",
+            "name": "住友電気工業",
+            "change": 0
+          }
+        ]
+      },
+      "不動産": {
+        "avg_change": 2.584,
+        "avg_volume_ratio": 1.13,
+        "avg_adx": 16.6,
+        "avg_rsi": 58.2,
+        "trend_consensus": 0.0,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "8802",
+            "name": "三菱地所",
+            "change": 3.3109
+          },
+          {
+            "code": "8830",
+            "name": "住友不動産",
+            "change": 2.8273
+          },
+          {
+            "code": "8801",
+            "name": "三井不動産",
+            "change": 1.6129
+          }
+        ]
+      },
+      "陸運": {
+        "avg_change": 1.283,
+        "avg_volume_ratio": 0.72,
+        "avg_adx": 21.7,
+        "avg_rsi": 58.4,
+        "trend_consensus": -1.0,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "9022",
+            "name": "JR東海",
+            "change": 1.6438
+          },
+          {
+            "code": "9021",
+            "name": "JR西日本",
+            "change": 1.1378
+          },
+          {
+            "code": "9020",
+            "name": "JR東日本",
+            "change": 1.0681
+          }
+        ]
+      },
+      "海運": {
+        "avg_change": 0.793,
+        "avg_volume_ratio": 0.72,
+        "avg_adx": 15.4,
+        "avg_rsi": 43.1,
+        "trend_consensus": 1.0,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "9101",
+            "name": "日本郵船",
+            "change": 1.5236
+          },
+          {
+            "code": "9104",
+            "name": "商船三井",
+            "change": 0.4979
+          },
+          {
+            "code": "9107",
+            "name": "川崎汽船",
+            "change": 0.358
+          }
+        ]
+      },
+      "空運": {
+        "avg_change": 2.747,
+        "avg_volume_ratio": 1.35,
+        "avg_adx": 36.9,
+        "avg_rsi": 67.3,
+        "trend_consensus": 2.0,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "9201",
+            "name": "日本航空",
+            "change": 3.0821
+          },
+          {
+            "code": "9202",
+            "name": "ANAホールディングス",
+            "change": 2.4125
+          }
+        ]
+      },
+      "建設": {
+        "avg_change": 2.636,
+        "avg_volume_ratio": 0.73,
+        "avg_adx": 18.2,
+        "avg_rsi": 58.2,
+        "trend_consensus": 1.33,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "1812",
+            "name": "鹿島建設",
+            "change": 3.0663
+          },
+          {
+            "code": "1801",
+            "name": "大成建設",
+            "change": 2.8859
+          },
+          {
+            "code": "1802",
+            "name": "大林組",
+            "change": 1.9551
+          }
+        ]
+      },
+      "その他製品": {
+        "avg_change": -0.458,
+        "avg_volume_ratio": 0.76,
+        "avg_adx": 12.7,
+        "avg_rsi": 51.8,
+        "trend_consensus": 0.5,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "7974",
+            "name": "任天堂",
+            "change": -2.4535
+          },
+          {
+            "code": "7832",
+            "name": "バンダイナムコ",
+            "change": 1.5378
+          }
+        ]
+      },
+      "石油石炭": {
+        "avg_change": 0.0,
+        "avg_volume_ratio": 0.78,
+        "avg_adx": 23.1,
+        "avg_rsi": 36.8,
+        "trend_consensus": -2.0,
+        "stock_count": 1,
+        "top_movers": [
+          {
+            "code": "5020",
+            "name": "ENEOSホールディングス",
+            "change": 0
+          }
+        ]
+      },
+      "鉱業": {
+        "avg_change": -2.943,
+        "avg_volume_ratio": 1.13,
+        "avg_adx": 19.7,
+        "avg_rsi": 35.6,
+        "trend_consensus": -2.0,
+        "stock_count": 1,
+        "top_movers": [
+          {
+            "code": "1605",
+            "name": "INPEX",
+            "change": -2.9429
+          }
+        ]
+      },
+      "電気ガス": {
+        "avg_change": 4.309,
+        "avg_volume_ratio": 1.48,
+        "avg_adx": 16.9,
+        "avg_rsi": 51.7,
+        "trend_consensus": 0.0,
+        "stock_count": 3,
+        "top_movers": [
+          {
+            "code": "9501",
+            "name": "東京電力HD",
+            "change": 7.9276
+          },
+          {
+            "code": "9503",
+            "name": "関西電力",
+            "change": 2.9027
+          },
+          {
+            "code": "9502",
+            "name": "中部電力",
+            "change": 2.0973
+          }
+        ]
+      },
+      "精密機器": {
+        "avg_change": 1.243,
+        "avg_volume_ratio": 0.8,
+        "avg_adx": 22.1,
+        "avg_rsi": 56.5,
+        "trend_consensus": 1.0,
+        "stock_count": 2,
+        "top_movers": [
+          {
+            "code": "7741",
+            "name": "HOYA",
+            "change": 1.7462
+          },
+          {
+            "code": "7733",
+            "name": "オリンパス",
+            "change": 0.7398
+          }
+        ]
+      }
+    }
+  },
+  "risk_dashboard": {
+    "position_sizing": {
+      "regime": "elevated",
+      "kelly_fraction": 10.0,
+      "safe_kelly": 5.0,
+      "vix_multiplier": 0.7,
+      "per_pick_fraction": 0.7,
+      "per_pick_amount": 70000,
+      "total_exposure": 3.5,
+      "max_loss_scenario": {
+        "max_loss": 0,
+        "max_loss_pct": 0
+      },
+      "recommendation": "⚠️ ボラティリティ上昇中。ポジションサイズを通常の70%に縮小し、損切りを厳格に管理すること。"
+    },
+    "portfolio_risk": {
+      "warnings": [],
+      "sector_distribution": {},
+      "risk_level": "low",
+      "diversification_score": 50
+    },
+    "vix_level": 23.1,
+    "risk_metrics": {
+      "sharpe_ratio": 0,
+      "sortino_ratio": 0.0,
+      "calmar_ratio": 0,
+      "avg_daily_return_pct": 0.0,
+      "daily_volatility_pct": 0.0,
+      "trading_days": 15
+    },
+    "guidelines": [
+      {
+        "title": "推奨ポジションサイズ",
+        "value": "1銘柄あたり ¥70,000",
+        "detail": "全体エクスポージャー: 3.5%"
+      },
+      {
+        "title": "損切り厳格化",
+        "value": "ATR×1.5以内",
+        "detail": "損切りラインを超えた銘柄は即座にロスカット"
+      },
+      {
+        "title": "最大損失シナリオ",
+        "value": "¥0",
+        "detail": "全銘柄が損切りに到達した場合の想定損失"
+      }
+    ]
+  },
+  "daytrade_picks": [],
+  "swing_picks": [],
+  "methodology": {
+    "technical_indicators": [
+      "SMA (5/25/75/200日)",
+      "EMA (5/25/75日)",
+      "MACD (12,26,9)",
+      "RSI (14日)",
+      "ADX (14日)",
+      "ストキャスティクス (%K14, %D3)",
+      "CCI (20日)",
+      "Williams %R (14日)",
+      "一目均衡表 (9,26,52)",
+      "パラボリックSAR",
+      "OBV",
+      "ATR (14日)",
+      "ボリンジャーバンド (20,2)",
+      "ケルトナーチャネル",
+      "TTMスクイーズ",
+      "MFI (14日)",
+      "VWAP",
+      "フィボナッチリトレースメント",
+      "ピボットポイント",
+      "出来高プロファイル (POC/VA)",
+      "ローソク足パターン認識",
+      "RSI/MACDダイバージェンス検出"
+    ],
+    "screening_process": "全上場銘柄 → 流動性フィルタ（出来高・時価総額）→ テクニカルスクリーニング → マルチタイムフレーム分析 → ファンダメンタルズ評価（5軸） → セクターローテーション判定 → 多因子スコアリング（11因子） → セクターバランス調整 → 上位銘柄選出",
+    "scoring_model": "トレンド・出来高・テクニカルシグナル・ボラティリティ・カタリスト・リスクリワード・MTFアライメント・BBスクイーズ・キャンドルパターン・ダイバージェンス・VIX適応調整の多軸評価",
+    "risk_management": "Kelly基準ポジションサイジング・VIX適応型パラメータ調整・ポートフォリオ相関分析・セクター分散・最大損失シナリオ計算",
+    "data_source": "Yahoo Finance (yfinance)"
+  },
+  "disclaimer": "当サイトは投資助言・投資勧誘を目的としたものではありません。掲載情報は「情報提供」を目的としており、特定の有価証券の売買を推奨するものではありません。投資に関する最終判断はご自身の責任で行ってください。過去のパフォーマンスは将来の成果を保証するものではありません。"
+}
