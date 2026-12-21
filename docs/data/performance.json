@@ -142,6 +142,13 @@
       "trades": [],
       "day_pnl": 0,
       "capital_after": 10000000
+    },
+    {
+      "date": "2026-12-18",
+      "eval_date": "2026-12-18",
+      "trades": [],
+      "day_pnl": 0,
+      "capital_after": 10000000
     }
   ],
   "open_positions": [],
@@ -187,8 +194,8 @@
       "picks": []
     }
   ],
-  "last_entered_report_date": "2026-12-17",
-  "last_processed_date": "2026-12-17",
+  "last_entered_report_date": "2026-12-18",
+  "last_processed_date": "2026-12-18",
   "strategy": "v2",
   "strategy_started": "2026-11-28",
   "strategy_note": "Trend-swing v2: long-only, Nikkei regime filter, 2xATR stop, +2R target, +1R partial, 0.5% risk per trade, max 5 positions."
